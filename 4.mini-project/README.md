@@ -1,4 +1,5 @@
 # Job Posting Skill Extractor (AI-11)
+https://my-ai-portfolio-template-7t4vc5qxbbxadypfnnefec.streamlit.app/
 
 A Streamlit application that extracts technical and soft skills from job postings using the Groq API, verifies each extracted skill against its original description, and calculates skill demand with pandas.
 
