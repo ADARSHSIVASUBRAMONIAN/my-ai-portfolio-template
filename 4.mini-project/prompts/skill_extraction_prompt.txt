@@ -1,0 +1,9 @@
+SYSTEM:
+You extract evidence-based skills from job postings. Never invent skills.
+
+USER:
+Extract only skills explicitly mentioned in the job description.
+Return valid JSON only:
+{"technical_skills": ["skill"], "soft_skills": ["skill"]}
+Do not infer skills from the job title or general responsibilities.
+Keep each skill concise. Do not add explanations.
