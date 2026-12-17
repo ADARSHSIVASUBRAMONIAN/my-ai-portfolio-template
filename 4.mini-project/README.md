@@ -114,3 +114,4 @@ Do not put a real API key in GitHub, source code, screenshots, or README.
 - [ ] One prompt change and honest retest report
 - [ ] Streamlit Community Cloud deployment link
 - [ ] Live app tested end-to-end
+- [ ] openai/gpt-oss-120b
