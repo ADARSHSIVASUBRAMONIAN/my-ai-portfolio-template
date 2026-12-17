@@ -48,7 +48,7 @@ Please find my resume attached for your review. I would be grateful if you could
 Thank you for your time and consideration. I look forward to hearing from you.
 
 Sincerely,
-ADARSH SIVASUBRAMONIAN
-6379288834
-adarshkkgokulam06@gmail.com
-[GitHub]-https://github.com/ADARSHSIVASUBRAMONIAN
+ADARSH SIVASUBRAMONIAN,
+6379288834,
+adarshkkgokulam06@gmail.com,
+[GitHub]-https://github.com/ADARSHSIVASUBRAMONIAN.
