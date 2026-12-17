@@ -1,15 +1,20 @@
 # My AI Portfolio
 
-**Name:** 
+**Name: ADARSH SIVASUBRAMONIAN** 
 **Course:** T.I.M.E. Generative AI Module
-**Batch / Year:** 
+**Batch / Year: TI05/2028** 
 
 ## About me
-Write 2 to 3 lines about yourself.
+My name is Adarsh Sivasubramonian. I am a student passionate about technology, innovation, and learning new skills. I am interested in Artificial Intelligence, Python programming, and developing creative projects. I enjoy exploring AI tools and using them to solve real-world problems. My goal is to improve my knowledge, creativity, and problem-solving skills.
 
 ## Skills I learned
-- 
-- 
+- Prompt Engineering
+- Generative AI Tools
+- AI-assisted Coding using Python
+- Streamlit Application Development
+- AI-powered Productivity
+- Debugging and Problem Solving
+- Critical Thinking and Reflection
 
 ## My work
 | Day | Folder | What is inside |
